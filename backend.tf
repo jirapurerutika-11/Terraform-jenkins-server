@@ -1,7 +1,7 @@
 terraform {
   backend "s3" {
-    bucket = "jenkins-server-terraform-state-gauri"
+    bucket = "jenkins-server-terraform-state-rutika"
     region = "us-east-1"
-    key = "eks/terraform.tfstate"
+    key = "Project/terraform.tfstate"
   }
 }
